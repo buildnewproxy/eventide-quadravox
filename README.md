@@ -62,3 +62,4 @@ Set the global key and scale before you audition a single interval, every time, 
 Eventide Quadravox is a trademark of Eventide Inc. This page is an independent discussion of the plugin and is not affiliated with, endorsed by, or sponsored by Eventide. Product behavior and available controls may change between releases.
 
 <!-- m:bf68e033b5 -->
+
